@@ -1,0 +1,2278 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Dr. Vikram Patil — Professor &amp; Dean R&amp;D | Mumbai, Maharashtra</title>
+  <meta name="description" content="Academic & R&D Portfolio of Dr. Vikram Patil, Professor & Dean R&D in Mumbai, Maharashtra. Specializing in Edge AI, Embedded Systems, Patents, and Doctoral Research." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --bg-midnight: #05070c;
+      --bg-deep: #090d16;
+      --card-slate: #0f172a;
+      --card-slate-elevated: #131d33;
+      --border-subtle: rgba(148, 163, 184, 0.14);
+      --border-glow: rgba(34, 211, 238, 0.45);
+      --electric-blue: #3b82f6;
+      --electric-blue-deep: #2563eb;
+      --cyan: #22d3ee;
+      --cyan-soft: rgba(34, 211, 238, 0.14);
+      --blue-soft: rgba(59, 130, 246, 0.14);
+      --text-primary: #f8fafc;
+      --text-secondary: #94a3b8;
+      --text-muted: #64748b;
+      --font-heading: 'Space Grotesk', system-ui, -apple-system, sans-serif;
+      --font-body: 'Inter', system-ui, -apple-system, sans-serif;
+      --radius-lg: 18px;
+      --radius-md: 12px;
+      --max-width: 1200px;
+    }
+
+    *, *::before, *::after {
+      box-sizing: border-box;
+    }
+
+    html {
+      overflow-x: clip;
+      background-color: var(--bg-midnight);
+      color: var(--text-primary);
+      font-family: var(--font-body);
+      -webkit-font-smoothing: antialiased;
+      -moz-osx-font-smoothing: grayscale;
+    }
+
+    body {
+      margin: 0;
+      padding: 0;
+      overflow-x: clip;
+      background:
+        radial-gradient(ellipse 75% 45% at 15% 0%, rgba(37, 99, 235, 0.14), transparent 65%),
+        radial-gradient(ellipse 60% 40% at 88% 12%, rgba(34, 211, 238, 0.12), transparent 60%),
+        var(--bg-midnight);
+      color: var(--text-primary);
+      line-height: 1.6;
+      position: relative;
+    }
+
+    /* Subtle Tech Grid Background */
+    .tech-grid-bg {
+      position: fixed;
+      inset: 0;
+      pointer-events: none;
+      z-index: 0;
+      background-image:
+        linear-gradient(to right, rgba(148, 163, 184, 0.035) 1px, transparent 1px),
+        linear-gradient(to bottom, rgba(148, 163, 184, 0.035) 1px, transparent 1px);
+      background-size: 56px 56px;
+      mask-image: radial-gradient(ellipse 85% 75% at 50% 25%, #000 35%, transparent 100%);
+    }
+
+    .container {
+      width: 100%;
+      max-width: var(--max-width);
+      margin-inline: auto;
+      padding-inline: clamp(16px, 4vw, 32px);
+      position: relative;
+      z-index: 1;
+    }
+
+    h1, h2, h3, h4, .font-heading {
+      font-family: var(--font-heading);
+      letter-spacing: -0.025em;
+      margin: 0;
+    }
+
+    p {
+      margin: 0;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    /* Navbar */
+    .navbar {
+      position: sticky;
+      top: 0;
+      z-index: 50;
+      backdrop-filter: blur(14px);
+      -webkit-backdrop-filter: blur(14px);
+      background: rgba(5, 7, 12, 0.78);
+      border-bottom: 1px solid rgba(148, 163, 184, 0.1);
+    }
+
+    .nav-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      min-height: 70px;
+    }
+
+    .brand {
+      display: inline-flex;
+      align-items: center;
+      gap: 12px;
+      min-width: 0;
+    }
+
+    .brand-mark {
+      width: 38px;
+      height: 38px;
+      border-radius: 10px;
+      display: grid;
+      place-items: center;
+      font-family: var(--font-heading);
+      font-weight: 700;
+      font-size: 0.95rem;
+      color: #fff;
+      background: linear-gradient(135deg, var(--electric-blue-deep), var(--cyan));
+      box-shadow: 0 0 20px rgba(34, 211, 238, 0.35);
+      flex-shrink: 0;
+    }
+
+    .brand-text {
+      display: flex;
+      flex-direction: column;
+      min-width: 0;
+    }
+
+    .brand-name {
+      font-family: var(--font-heading);
+      font-weight: 700;
+      font-size: 1rem;
+      color: var(--text-primary);
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+
+    .brand-sub {
+      font-size: 0.72rem;
+      color: var(--cyan);
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 28px;
+    }
+
+    .nav-links a {
+      font-size: 0.9rem;
+      font-weight: 500;
+      color: var(--text-secondary);
+      transition: color 0.2s ease;
+      position: relative;
+    }
+
+    .nav-links a:hover,
+    .nav-links a:focus-visible {
+      color: var(--cyan);
+    }
+
+    .nav-cta {
+      padding: 9px 18px;
+      border-radius: 999px;
+      font-size: 0.86rem;
+      font-weight: 600;
+      color: #fff !important;
+      background: linear-gradient(135deg, rgba(37, 99, 235, 0.9), rgba(6, 182, 212, 0.9));
+      border: 1px solid rgba(34, 211, 238, 0.45);
+      box-shadow: 0 0 18px rgba(37, 99, 235, 0.35);
+      transition: transform 0.2s ease, box-shadow 0.2s ease;
+      white-space: nowrap;
+    }
+
+    .nav-cta:hover {
+      transform: translateY(-1px);
+      box-shadow: 0 0 26px rgba(34, 211, 238, 0.5);
+    }
+
+    .mobile-menu-btn {
+      display: none;
+      background: rgba(15, 23, 42, 0.9);
+      border: 1px solid var(--border-subtle);
+      color: var(--text-primary);
+      border-radius: 10px;
+      width: 42px;
+      height: 42px;
+      align-items: center;
+      justify-content: center;
+      cursor: pointer;
+    }
+
+    /* Sections */
+    section {
+      padding-block: clamp(48px, 7vw, 84px);
+    }
+
+    .section-header {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: flex-end;
+      justify-content: space-between;
+      gap: 16px;
+      margin-bottom: 32px;
+    }
+
+    .section-eyebrow {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      font-size: 0.78rem;
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 0.12em;
+      color: var(--cyan);
+      margin-bottom: 10px;
+    }
+
+    .section-eyebrow::before {
+      content: "";
+      width: 18px;
+      height: 2px;
+      border-radius: 2px;
+      background: linear-gradient(90deg, var(--electric-blue), var(--cyan));
+      box-shadow: 0 0 10px var(--cyan);
+    }
+
+    .section-title {
+      font-size: clamp(1.65rem, 3.2vw, 2.35rem);
+      font-weight: 700;
+      color: var(--text-primary);
+      line-height: 1.15;
+    }
+
+    .section-subtitle {
+      color: var(--text-secondary);
+      max-width: 540px;
+      font-size: 0.96rem;
+    }
+
+    /* Shared Card Hover System */
+    .tech-card {
+      background: linear-gradient(180deg, rgba(19, 29, 51, 0.78) 0%, rgba(15, 23, 42, 0.94) 100%);
+      border: 1px solid var(--border-subtle);
+      border-radius: var(--radius-lg);
+      position: relative;
+      overflow: hidden;
+      min-width: 0;
+      transition:
+        transform 0.32s cubic-bezier(0.22, 1, 0.36, 1),
+        border-color 0.32s ease,
+        box-shadow 0.32s ease,
+        background 0.32s ease;
+    }
+
+    .tech-card::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background: radial-gradient(380px circle at var(--mouse-x, 50%) var(--mouse-y, 0%), rgba(34, 211, 238, 0.11), transparent 60%);
+      opacity: 0;
+      transition: opacity 0.32s ease;
+      pointer-events: none;
+    }
+
+    .tech-card::after {
+      content: "";
+      position: absolute;
+      top: 0;
+      left: 16%;
+      right: 16%;
+      height: 1px;
+      background: linear-gradient(90deg, transparent, var(--cyan), var(--electric-blue), transparent);
+      opacity: 0;
+      transition: opacity 0.32s ease, left 0.32s ease, right 0.32s ease;
+      pointer-events: none;
+    }
+
+    .tech-card:hover {
+      transform: translateY(-5px);
+      border-color: rgba(34, 211, 238, 0.48);
+      box-shadow:
+        0 18px 40px -15px rgba(2, 6, 23, 0.85),
+        0 0 26px -6px rgba(34, 211, 238, 0.24),
+        0 0 12px -4px rgba(59, 130, 246, 0.22);
+    }
+
+    .tech-card:hover::before {
+      opacity: 1;
+    }
+
+    .tech-card:hover::after {
+      opacity: 1;
+      left: 8%;
+      right: 8%;
+    }
+
+    /* HERO SECTION (2-Column Split) */
+    .hero {
+      padding-top: clamp(36px, 6vw, 72px);
+      padding-bottom: clamp(40px, 6vw, 68px);
+    }
+
+    .hero-grid {
+      display: grid;
+      grid-template-columns: minmax(0, 1.22fr) minmax(0, 0.88fr);
+      gap: clamp(32px, 5vw, 64px);
+      align-items: center;
+    }
+
+    .hero-badge-row {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 10px;
+      margin-bottom: 20px;
+    }
+
+    .status-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 6px 14px;
+      border-radius: 999px;
+      background: rgba(15, 23, 42, 0.9);
+      border: 1px solid rgba(34, 211, 238, 0.28);
+      font-size: 0.8rem;
+      font-weight: 500;
+      color: #cffafe;
+      box-shadow: 0 0 20px rgba(34, 211, 238, 0.12);
+    }
+
+    .pulse-dot {
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      background: var(--cyan);
+      box-shadow: 0 0 10px var(--cyan);
+      animation: pulseGlow 2.2s infinite ease-in-out;
+    }
+
+    @keyframes pulseGlow {
+      0%, 100% { transform: scale(1); opacity: 1; }
+      50% { transform: scale(1.35); opacity: 0.65; }
+    }
+
+    .location-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 6px 12px;
+      border-radius: 999px;
+      background: rgba(30, 41, 59, 0.55);
+      border: 1px solid var(--border-subtle);
+      font-size: 0.8rem;
+      color: var(--text-secondary);
+    }
+
+    .hero-title {
+      font-size: clamp(2.25rem, 5vw, 3.85rem);
+      font-weight: 700;
+      line-height: 1.07;
+      letter-spacing: -0.035em;
+      color: var(--text-primary);
+      margin-bottom: 16px;
+    }
+
+    .hero-title .gradient-name {
+      background: linear-gradient(120deg, #ffffff 15%, #93c5fd 60%, #22d3ee 100%);
+      -webkit-background-clip: text;
+      background-clip: text;
+      color: transparent;
+    }
+
+    /* Interactive Typing + Sliding Role Switcher */
+    .role-rotator-wrap {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 10px;
+      margin-bottom: 22px;
+      min-height: 48px;
+    }
+
+    .role-prefix {
+      font-family: var(--font-heading);
+      font-size: clamp(1.15rem, 2.2vw, 1.55rem);
+      font-weight: 500;
+      color: var(--text-secondary);
+    }
+
+    .role-stage {
+      position: relative;
+      display: inline-flex;
+      align-items: center;
+      padding: 6px 16px;
+      border-radius: 12px;
+      background: linear-gradient(90deg, rgba(37, 99, 235, 0.18), rgba(6, 182, 212, 0.16));
+      border: 1px solid rgba(34, 211, 238, 0.42);
+      box-shadow: 0 0 24px rgba(34, 211, 238, 0.16);
+      overflow: hidden;
+      min-width: 190px;
+    }
+
+    .role-typed-text {
+      font-family: var(--font-heading);
+      font-size: clamp(1.15rem, 2.2vw, 1.55rem);
+      font-weight: 700;
+      background: linear-gradient(90deg, #60a5fa, #22d3ee);
+      -webkit-background-clip: text;
+      background-clip: text;
+      color: transparent;
+      display: inline-block;
+      white-space: nowrap;
+      transition: transform 0.32s cubic-bezier(0.22, 1, 0.36, 1), opacity 0.28s ease;
+    }
+
+    .role-typed-text.sliding-out {
+      opacity: 0;
+      transform: translateY(-10px);
+    }
+
+    .role-typed-text.sliding-in {
+      animation: slideInRole 0.35s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+    }
+
+    @keyframes slideInRole {
+      from { opacity: 0; transform: translateY(10px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    .typing-caret {
+      display: inline-block;
+      width: 2.5px;
+      height: 1.35em;
+      margin-left: 5px;
+      border-radius: 2px;
+      background: var(--cyan);
+      box-shadow: 0 0 10px var(--cyan);
+      animation: blinkCaret 0.9s steps(2, start) infinite;
+      flex-shrink: 0;
+    }
+
+    @keyframes blinkCaret {
+      0%, 100% { opacity: 1; }
+      50% { opacity: 0; }
+    }
+
+    .role-pills {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-bottom: 24px;
+    }
+
+    .role-pill-btn {
+      font-family: var(--font-body);
+      font-size: 0.78rem;
+      font-weight: 500;
+      padding: 5px 12px;
+      border-radius: 999px;
+      background: rgba(15, 23, 42, 0.85);
+      border: 1px solid var(--border-subtle);
+      color: var(--text-secondary);
+      cursor: pointer;
+      transition: all 0.22s ease;
+    }
+
+    .role-pill-btn:hover {
+      border-color: rgba(59, 130, 246, 0.5);
+      color: var(--text-primary);
+    }
+
+    .role-pill-btn.active {
+      background: rgba(34, 211, 238, 0.14);
+      border-color: rgba(34, 211, 238, 0.55);
+      color: #cffafe;
+      box-shadow: 0 0 14px rgba(34, 211, 238, 0.18);
+    }
+
+    .hero-bio {
+      font-size: clamp(0.98rem, 1.3vw, 1.08rem);
+      color: var(--text-secondary);
+      max-width: 600px;
+      margin-bottom: 28px;
+    }
+
+    .hero-bio strong {
+      color: var(--text-primary);
+      font-weight: 600;
+    }
+
+    .hero-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 14px;
+      margin-bottom: 26px;
+    }
+
+    .btn-primary {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      padding: 13px 24px;
+      border-radius: 12px;
+      font-weight: 600;
+      font-size: 0.94rem;
+      color: #fff;
+      background: linear-gradient(135deg, var(--electric-blue-deep), #0891b2);
+      border: 1px solid rgba(34, 211, 238, 0.45);
+      box-shadow: 0 10px 28px -8px rgba(37, 99, 235, 0.65), 0 0 18px rgba(34, 211, 238, 0.25);
+      transition: transform 0.25s ease, box-shadow 0.25s ease;
+      cursor: pointer;
+    }
+
+    .btn-primary:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 14px 32px -8px rgba(34, 211, 238, 0.55), 0 0 24px rgba(34, 211, 238, 0.4);
+    }
+
+    .btn-secondary {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      padding: 13px 22px;
+      border-radius: 12px;
+      font-weight: 600;
+      font-size: 0.94rem;
+      color: var(--text-primary);
+      background: rgba(15, 23, 42, 0.85);
+      border: 1px solid rgba(148, 163, 184, 0.24);
+      transition: transform 0.25s ease, border-color 0.25s ease, box-shadow 0.25s ease;
+      cursor: pointer;
+    }
+
+    .btn-secondary:hover {
+      transform: translateY(-2px);
+      border-color: var(--cyan);
+      box-shadow: 0 0 20px rgba(34, 211, 238, 0.16);
+    }
+
+    .hero-domains {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+
+    .domain-tag {
+      font-size: 0.76rem;
+      font-weight: 500;
+      color: var(--text-secondary);
+      padding: 5px 11px;
+      border-radius: 8px;
+      background: rgba(15, 23, 42, 0.65);
+      border: 1px solid rgba(148, 163, 184, 0.12);
+    }
+
+    /* Right Hero Circular Glowing Photo Frame */
+    .hero-visual {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      min-width: 0;
+    }
+
+    .portrait-orbit {
+      position: relative;
+      width: min(100%, 380px);
+      aspect-ratio: 1 / 1;
+      display: grid;
+      place-items: center;
+      padding: 20px;
+    }
+
+    .orbit-glow {
+      position: absolute;
+      inset: 8%;
+      border-radius: 50%;
+      background: radial-gradient(circle, rgba(34, 211, 238, 0.28) 0%, rgba(37, 99, 235, 0.24) 45%, transparent 72%);
+      filter: blur(26px);
+      z-index: 0;
+      pointer-events: none;
+    }
+
+    .orbit-ring-outer {
+      position: absolute;
+      inset: 4px;
+      border-radius: 50%;
+      border: 1px dashed rgba(34, 211, 238, 0.35);
+      animation: spinSlow 28s linear infinite;
+      pointer-events: none;
+    }
+
+    .orbit-ring-inner {
+      position: absolute;
+      inset: 16px;
+      border-radius: 50%;
+      background: conic-gradient(from 0deg, rgba(34, 211, 238, 0.85), rgba(59, 130, 246, 0.15), rgba(34, 211, 238, 0.65), rgba(37, 99, 235, 0.1), rgba(34, 211, 238, 0.85));
+      padding: 3px;
+      -webkit-mask: linear-gradient(#fff 0 0) content-box, linear-gradient(#fff 0 0);
+      -webkit-mask-composite: xor;
+      mask-composite: exclude;
+      animation: spinReverse 16s linear infinite;
+      pointer-events: none;
+    }
+
+    @keyframes spinSlow {
+      to { transform: rotate(360deg); }
+    }
+    @keyframes spinReverse {
+      to { transform: rotate(-360deg); }
+    }
+
+    .portrait-frame {
+      position: relative;
+      z-index: 2;
+      width: 100%;
+      height: 100%;
+      border-radius: 50%;
+      padding: 8px;
+      background: linear-gradient(145deg, rgba(34, 211, 238, 0.55), rgba(37, 99, 235, 0.35), rgba(15, 23, 42, 0.95));
+      box-shadow:
+        0 0 42px rgba(34, 211, 238, 0.25),
+        inset 0 0 24px rgba(59, 130, 246, 0.3);
+      transition: transform 0.4s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.4s ease;
+    }
+
+    .portrait-frame:hover {
+      transform: scale(1.02);
+      box-shadow:
+        0 0 56px rgba(34, 211, 238, 0.42),
+        0 0 28px rgba(59, 130, 246, 0.38);
+    }
+
+    .portrait-inner {
+      width: 100%;
+      height: 100%;
+      border-radius: 50%;
+      overflow: hidden;
+      background: #0b1120;
+      position: relative;
+    }
+
+    .portrait-inner img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: center top;
+      display: block;
+    }
+
+    .floating-chip {
+      position: absolute;
+      z-index: 4;
+      display: flex;
+      align-items: center;
+      gap: 9px;
+      padding: 9px 14px;
+      border-radius: 12px;
+      background: rgba(15, 23, 42, 0.92);
+      backdrop-filter: blur(10px);
+      border: 1px solid rgba(34, 211, 238, 0.35);
+      box-shadow: 0 12px 28px rgba(2, 6, 23, 0.7), 0 0 16px rgba(34, 211, 238, 0.16);
+      font-size: 0.78rem;
+      pointer-events: none;
+    }
+
+    .floating-chip.top-left {
+      top: 10%;
+      left: 0;
+    }
+
+    .floating-chip.bottom-right {
+      bottom: 8%;
+      right: 0;
+    }
+
+    .chip-icon {
+      width: 28px;
+      height: 28px;
+      border-radius: 8px;
+      display: grid;
+      place-items: center;
+      background: linear-gradient(135deg, rgba(59, 130, 246, 0.25), rgba(34, 211, 238, 0.25));
+      color: var(--cyan);
+      flex-shrink: 0;
+    }
+
+    .chip-label {
+      font-weight: 700;
+      color: var(--text-primary);
+      display: block;
+      line-height: 1.2;
+    }
+
+    .chip-sub {
+      color: var(--text-secondary);
+      font-size: 0.7rem;
+      display: block;
+    }
+
+    /* 4-COLUMN ACHIEVEMENT STATS ROW */
+    .stats-section {
+      padding-block: 24px 56px;
+    }
+
+    .stats-grid {
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: 20px;
+    }
+
+    .stat-card {
+      padding: 26px 22px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 14px;
+    }
+
+    .stat-top {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+    }
+
+    .stat-icon {
+      width: 44px;
+      height: 44px;
+      border-radius: 12px;
+      display: grid;
+      place-items: center;
+      background: linear-gradient(135deg, rgba(37, 99, 235, 0.2), rgba(34, 211, 238, 0.16));
+      border: 1px solid rgba(34, 211, 238, 0.28);
+      color: var(--cyan);
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+
+    .stat-card:hover .stat-icon {
+      transform: scale(1.08);
+      box-shadow: 0 0 18px rgba(34, 211, 238, 0.35);
+    }
+
+    .stat-badge {
+      font-size: 0.72rem;
+      font-weight: 600;
+      color: var(--cyan);
+      padding: 4px 10px;
+      border-radius: 999px;
+      background: rgba(34, 211, 238, 0.1);
+      border: 1px solid rgba(34, 211, 238, 0.25);
+      white-space: nowrap;
+    }
+
+    .stat-value {
+      font-family: var(--font-heading);
+      font-size: clamp(2rem, 3.2vw, 2.65rem);
+      font-weight: 700;
+      line-height: 1;
+      background: linear-gradient(120deg, #ffffff 30%, #60a5fa 75%, #22d3ee 100%);
+      -webkit-background-clip: text;
+      background-clip: text;
+      color: transparent;
+    }
+
+    .stat-label {
+      font-family: var(--font-heading);
+      font-size: 1rem;
+      font-weight: 600;
+      color: var(--text-primary);
+      margin-bottom: 4px;
+    }
+
+    .stat-desc {
+      font-size: 0.82rem;
+      color: var(--text-secondary);
+      line-height: 1.45;
+    }
+
+    /* 2-COLUMN SPLIT CAREER TIMELINE ROW */
+    .timeline-split {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 28px;
+      align-items: start;
+    }
+
+    .timeline-panel {
+      padding: clamp(22px, 3vw, 30px);
+    }
+
+    .panel-head {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      margin-bottom: 26px;
+      padding-bottom: 16px;
+      border-bottom: 1px solid rgba(148, 163, 184, 0.12);
+    }
+
+    .panel-icon {
+      width: 40px;
+      height: 40px;
+      border-radius: 11px;
+      display: grid;
+      place-items: center;
+      background: rgba(59, 130, 246, 0.16);
+      border: 1px solid rgba(59, 130, 246, 0.35);
+      color: #60a5fa;
+      flex-shrink: 0;
+    }
+
+    .panel-icon.cyan {
+      background: rgba(34, 211, 238, 0.14);
+      border-color: rgba(34, 211, 238, 0.35);
+      color: var(--cyan);
+    }
+
+    .panel-title {
+      font-size: 1.25rem;
+      font-weight: 700;
+    }
+
+    .panel-sub {
+      font-size: 0.82rem;
+      color: var(--text-secondary);
+    }
+
+    .timeline-list {
+      position: relative;
+      padding-left: 26px;
+      display: flex;
+      flex-direction: column;
+      gap: 24px;
+    }
+
+    .timeline-list::before {
+      content: "";
+      position: absolute;
+      left: 7px;
+      top: 8px;
+      bottom: 8px;
+      width: 2px;
+      background: linear-gradient(180deg, var(--cyan), var(--electric-blue), rgba(148, 163, 184, 0.15));
+      border-radius: 2px;
+    }
+
+    .timeline-item {
+      position: relative;
+      padding: 14px 16px;
+      border-radius: 12px;
+      background: rgba(10, 15, 28, 0.6);
+      border: 1px solid rgba(148, 163, 184, 0.1);
+      transition: transform 0.25s ease, border-color 0.25s ease, background 0.25s ease;
+    }
+
+    .timeline-item:hover {
+      transform: translateX(4px);
+      border-color: rgba(34, 211, 238, 0.38);
+      background: rgba(15, 23, 42, 0.9);
+    }
+
+    .timeline-item::before {
+      content: "";
+      position: absolute;
+      left: -25px;
+      top: 19px;
+      width: 12px;
+      height: 12px;
+      border-radius: 50%;
+      background: var(--bg-midnight);
+      border: 2.5px solid var(--cyan);
+      box-shadow: 0 0 12px rgba(34, 211, 238, 0.75);
+    }
+
+    .tl-year {
+      display: inline-block;
+      font-size: 0.75rem;
+      font-weight: 600;
+      color: var(--cyan);
+      letter-spacing: 0.04em;
+      margin-bottom: 4px;
+    }
+
+    .tl-role {
+      font-family: var(--font-heading);
+      font-size: 1.03rem;
+      font-weight: 600;
+      color: var(--text-primary);
+      margin-bottom: 2px;
+    }
+
+    .tl-org {
+      font-size: 0.86rem;
+      font-weight: 500;
+      color: #93c5fd;
+      margin-bottom: 8px;
+    }
+
+    .tl-detail {
+      font-size: 0.84rem;
+      color: var(--text-secondary);
+      line-height: 1.5;
+    }
+
+    /* INTERACTIVE FILTER TABS + 3-COLUMN CARD GRID */
+    .filter-bar {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 10px;
+      margin-bottom: 28px;
+      padding: 6px;
+      border-radius: 14px;
+      background: rgba(15, 23, 42, 0.78);
+      border: 1px solid var(--border-subtle);
+      width: fit-content;
+      max-width: 100%;
+    }
+
+    .filter-tab {
+      font-family: var(--font-heading);
+      font-size: 0.9rem;
+      font-weight: 600;
+      padding: 10px 18px;
+      border-radius: 10px;
+      border: 1px solid transparent;
+      background: transparent;
+      color: var(--text-secondary);
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      transition: all 0.25s ease;
+    }
+
+    .filter-tab:hover {
+      color: var(--text-primary);
+      background: rgba(30, 41, 59, 0.55);
+    }
+
+    .filter-tab.active {
+      color: #fff;
+      background: linear-gradient(135deg, rgba(37, 99, 235, 0.85), rgba(6, 182, 212, 0.75));
+      border-color: rgba(34, 211, 238, 0.5);
+      box-shadow: 0 4px 18px rgba(34, 211, 238, 0.25);
+    }
+
+    .tab-count {
+      font-family: var(--font-body);
+      font-size: 0.72rem;
+      font-weight: 600;
+      padding: 2px 7px;
+      border-radius: 999px;
+      background: rgba(5, 7, 12, 0.45);
+      color: inherit;
+    }
+
+    .portfolio-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 22px;
+      transition: opacity 0.22s ease;
+    }
+
+    .portfolio-card {
+      padding: 24px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 16px;
+      animation: cardFadeIn 0.35s cubic-bezier(0.22, 1, 0.36, 1) both;
+    }
+
+    @keyframes cardFadeIn {
+      from { opacity: 0.85; transform: translateY(8px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    .p-card-top {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+    }
+
+    .p-tag {
+      font-size: 0.72rem;
+      font-weight: 600;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+      padding: 4px 10px;
+      border-radius: 999px;
+      background: rgba(59, 130, 246, 0.14);
+      border: 1px solid rgba(59, 130, 246, 0.32);
+      color: #93c5fd;
+    }
+
+    .p-tag.cyan {
+      background: rgba(34, 211, 238, 0.12);
+      border-color: rgba(34, 211, 238, 0.34);
+      color: #67e8f9;
+    }
+
+    .p-year {
+      font-size: 0.78rem;
+      font-weight: 600;
+      color: var(--text-muted);
+      white-space: nowrap;
+    }
+
+    .p-title {
+      font-size: 1.08rem;
+      font-weight: 700;
+      color: var(--text-primary);
+      line-height: 1.35;
+      margin-bottom: 8px;
+    }
+
+    .p-desc {
+      font-size: 0.86rem;
+      color: var(--text-secondary);
+      line-height: 1.55;
+    }
+
+    .p-meta {
+      padding-top: 14px;
+      border-top: 1px solid rgba(148, 163, 184, 0.1);
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+      font-size: 0.8rem;
+      color: var(--text-secondary);
+    }
+
+    .p-meta-row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+    }
+
+    .p-meta-label {
+      color: var(--text-muted);
+    }
+
+    .p-meta-val {
+      color: #e2e8f0;
+      font-weight: 500;
+      text-align: right;
+    }
+
+    /* 2-COLUMN MINIMALIST CONTACT ROW */
+    .contact-grid {
+      display: grid;
+      grid-template-columns: minmax(0, 1fr) minmax(0, 1.1fr);
+      gap: 28px;
+      align-items: stretch;
+    }
+
+    .contact-info-card,
+    .contact-form-card {
+      padding: clamp(24px, 3.5vw, 34px);
+    }
+
+    .contact-info-card {
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 24px;
+    }
+
+    .contact-list {
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+    }
+
+    .contact-item {
+      display: flex;
+      align-items: flex-start;
+      gap: 14px;
+      padding: 12px 14px;
+      border-radius: 12px;
+      background: rgba(10, 15, 28, 0.6);
+      border: 1px solid rgba(148, 163, 184, 0.1);
+      transition: border-color 0.25s ease, transform 0.25s ease;
+    }
+
+    .contact-item:hover {
+      border-color: rgba(34, 211, 238, 0.35);
+      transform: translateX(3px);
+    }
+
+    .contact-item-icon {
+      width: 36px;
+      height: 36px;
+      border-radius: 10px;
+      display: grid;
+      place-items: center;
+      background: rgba(34, 211, 238, 0.12);
+      color: var(--cyan);
+      flex-shrink: 0;
+    }
+
+    .contact-item-label {
+      font-size: 0.74rem;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--text-muted);
+      margin-bottom: 2px;
+    }
+
+    .contact-item-value {
+      font-size: 0.92rem;
+      font-weight: 500;
+      color: var(--text-primary);
+      word-break: break-word;
+    }
+
+    .copy-btn {
+      margin-left: auto;
+      padding: 5px 10px;
+      font-size: 0.74rem;
+      font-weight: 600;
+      border-radius: 8px;
+      background: rgba(30, 41, 59, 0.85);
+      border: 1px solid rgba(148, 163, 184, 0.2);
+      color: var(--cyan);
+      cursor: pointer;
+      transition: all 0.2s ease;
+      flex-shrink: 0;
+    }
+
+    .copy-btn:hover {
+      border-color: var(--cyan);
+      background: rgba(34, 211, 238, 0.12);
+    }
+
+    .social-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+
+    .social-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+      padding: 8px 14px;
+      border-radius: 10px;
+      font-size: 0.82rem;
+      font-weight: 500;
+      color: var(--text-secondary);
+      background: rgba(10, 15, 28, 0.75);
+      border: 1px solid rgba(148, 163, 184, 0.14);
+      transition: all 0.22s ease;
+    }
+
+    .social-pill:hover {
+      color: var(--cyan);
+      border-color: rgba(34, 211, 238, 0.45);
+      transform: translateY(-2px);
+    }
+
+    /* Form */
+    .contact-form {
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+    }
+
+    .form-row-2 {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 14px;
+    }
+
+    .field {
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+      min-width: 0;
+    }
+
+    .field label {
+      font-size: 0.8rem;
+      font-weight: 500;
+      color: var(--text-secondary);
+    }
+
+    .field input,
+    .field select,
+    .field textarea {
+      width: 100%;
+      font-family: var(--font-body);
+      font-size: 0.9rem;
+      color: var(--text-primary);
+      background: rgba(6, 10, 19, 0.88);
+      border: 1px solid rgba(148, 163, 184, 0.2);
+      border-radius: 10px;
+      padding: 11px 14px;
+      outline: none;
+      transition: border-color 0.2s ease, box-shadow 0.2s ease;
+    }
+
+    .field input:focus,
+    .field select:focus,
+    .field textarea:focus {
+      border-color: var(--cyan);
+      box-shadow: 0 0 0 3px rgba(34, 211, 238, 0.14);
+    }
+
+    .field textarea {
+      resize: vertical;
+      min-height: 112px;
+    }
+
+    .form-footer {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      margin-top: 4px;
+    }
+
+    .form-note {
+      font-size: 0.78rem;
+      color: var(--text-muted);
+    }
+
+    .toast-msg {
+      display: none;
+      padding: 12px 14px;
+      border-radius: 10px;
+      background: rgba(34, 211, 238, 0.12);
+      border: 1px solid rgba(34, 211, 238, 0.45);
+      color: #cffafe;
+      font-size: 0.86rem;
+      font-weight: 500;
+    }
+
+    .toast-msg.visible {
+      display: block;
+    }
+
+    /* Footer */
+    footer {
+      border-top: 1px solid rgba(148, 163, 184, 0.1);
+      padding-block: 28px;
+      position: relative;
+      z-index: 1;
+    }
+
+    .footer-inner {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 14px;
+      font-size: 0.84rem;
+      color: var(--text-muted);
+    }
+
+    .footer-accent {
+      color: var(--cyan);
+    }
+
+    /* RESPONSIVE BREAKPOINTS */
+    @media (max-width: 1024px) {
+      .stats-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+      }
+
+      .portfolio-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+      }
+
+      .hero-grid {
+        grid-template-columns: minmax(0, 1.1fr) minmax(0, 0.9fr);
+      }
+    }
+
+    @media (max-width: 820px) {
+      .nav-links {
+        display: none;
+        position: absolute;
+        top: 70px;
+        left: 0;
+        right: 0;
+        flex-direction: column;
+        align-items: stretch;
+        gap: 6px;
+        padding: 16px 20px 22px;
+        background: rgba(5, 7, 12, 0.97);
+        border-bottom: 1px solid rgba(148, 163, 184, 0.16);
+      }
+
+      .nav-links.open {
+        display: flex;
+      }
+
+      .nav-links a {
+        padding: 10px 12px;
+        border-radius: 8px;
+      }
+
+      .nav-cta {
+        text-align: center;
+        margin-top: 6px;
+      }
+
+      .mobile-menu-btn {
+        display: inline-flex;
+      }
+
+      .hero-grid {
+        grid-template-columns: 1fr;
+        text-align: left;
+      }
+
+      .hero-visual {
+        order: -1;
+      }
+
+      .portrait-orbit {
+        width: min(100%, 300px);
+      }
+
+      .timeline-split,
+      .contact-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    @media (max-width: 600px) {
+      .stats-grid,
+      .portfolio-grid,
+      .form-row-2 {
+        grid-template-columns: 1fr;
+      }
+
+      .filter-bar {
+        width: 100%;
+      }
+
+      .filter-tab {
+        flex: 1 1 auto;
+        justify-content: center;
+        font-size: 0.84rem;
+        padding: 9px 12px;
+      }
+
+      .floating-chip {
+        padding: 7px 10px;
+        font-size: 0.72rem;
+      }
+
+      .floating-chip.top-left {
+        top: 4%;
+        left: 0;
+      }
+
+      .floating-chip.bottom-right {
+        bottom: 4%;
+        right: 0;
+      }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after {
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: 0.01ms !important;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="tech-grid-bg" aria-hidden="true"></div>
+
+  <!-- Navigation -->
+  <header class="navbar">
+    <div class="container nav-inner">
+      <a href="#top" class="brand" aria-label="Dr. Vikram Patil Home">
+        <span class="brand-mark">VP</span>
+        <span class="brand-text">
+          <span class="brand-name">Dr. Vikram Patil</span>
+          <span class="brand-sub">Professor &amp; Dean R&amp;D</span>
+        </span>
+      </a>
+
+      <nav class="nav-links" id="navLinks" aria-label="Primary Navigation">
+        <a href="#overview">Achievements</a>
+        <a href="#timeline">Career Timeline</a>
+        <a href="#showcase">R&amp;D Portfolio</a>
+        <a href="#contact" class="nav-cta">Collaborate</a>
+      </nav>
+
+      <button class="mobile-menu-btn" id="mobileMenuBtn" aria-label="Toggle navigation menu" aria-expanded="false">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+          <line x1="3" y1="6" x2="21" y2="6"></line>
+          <line x1="3" y1="12" x2="21" y2="12"></line>
+          <line x1="3" y1="18" x2="21" y2="18"></line>
+        </svg>
+      </button>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- Hero 2-Column Split -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <!-- Left Column: Bold Typography & Interactive Typing/Sliding Role -->
+        <div>
+          <div class="hero-badge-row">
+            <span class="status-pill">
+              <span class="pulse-dot"></span>
+              Dean R&amp;D &middot; Institutional Innovation Council
+            </span>
+            <span class="location-pill">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#22d3ee" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+                <circle cx="12" cy="10" r="3"></circle>
+              </svg>
+              Mumbai, Maharashtra
+            </span>
+          </div>
+
+          <h1 class="hero-title">
+            Advancing Deep-Tech &amp; <span class="gradient-name">Academic Innovation</span>
+          </h1>
+
+          <!-- Interactive Typing & Sliding Highlighted Roles -->
+          <div class="role-rotator-wrap" aria-live="polite">
+            <span class="role-prefix">Dr. Vikram Patil &mdash;</span>
+            <div class="role-stage">
+              <span class="role-typed-text" id="roleText">Dean R&amp;D</span>
+              <span class="typing-caret" aria-hidden="true"></span>
+            </div>
+          </div>
+
+          <div class="role-pills" role="group" aria-label="Select highlighted role">
+            <button type="button" class="role-pill-btn active" data-role-index="0">Dean R&amp;D</button>
+            <button type="button" class="role-pill-btn" data-role-index="1">Research Guide</button>
+            <button type="button" class="role-pill-btn" data-role-index="2">Tech Innovator</button>
+          </div>
+
+          <p class="hero-bio">
+            <strong>Professor of Electronics &amp; Computer Engineering</strong> and <strong>Dean (Research &amp; Development)</strong> in Mumbai with over 18 years of academic leadership. Spearheading sponsored research labs, translational patents, and doctoral mentorship across <strong>Edge AI, Smart IoT, and Autonomous Cyber-Physical Systems</strong>.
+          </p>
+
+          <div class="hero-actions">
+            <a href="#showcase" class="btn-primary">
+              <span>Explore Research &amp; Patents</span>
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <line x1="5" y1="12" x2="19" y2="12"></line>
+                <polyline points="12 5 19 12 12 19"></polyline>
+              </svg>
+            </a>
+            <a href="#contact" class="btn-secondary">
+              <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="#22d3ee" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path>
+                <polyline points="22,6 12,13 2,6"></polyline>
+              </svg>
+              <span>PhD &amp; Industry Inquiry</span>
+            </a>
+          </div>
+
+          <div class="hero-domains">
+            <span class="domain-tag">Edge AI &amp; TinyML</span>
+            <span class="domain-tag">IEEE Senior Member</span>
+            <span class="domain-tag">DST &amp; AICTE Principal Investigator</span>
+            <span class="domain-tag">IP &amp; Technology Transfer</span>
+          </div>
+        </div>
+
+        <!-- Right Column: Circular Glowing Photo Frame -->
+        <div class="hero-visual">
+          <div class="portrait-orbit">
+            <div class="orbit-glow" aria-hidden="true"></div>
+            <div class="orbit-ring-outer" aria-hidden="true"></div>
+            <div class="orbit-ring-inner" aria-hidden="true"></div>
+
+            <div class="portrait-frame">
+              <div class="portrait-inner">
+                <img src="./assets/dr-vikram-patil.jpg" alt="Dr. Vikram Patil, Professor and Dean R&D in Mumbai" />
+              </div>
+            </div>
+
+            <div class="floating-chip top-left">
+              <span class="chip-icon">
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
+                  <path d="M22 10v6M2 10l10-5 10 5-10 5z"></path>
+                  <path d="M6 12v5c3 3 9 3 12 0v-5"></path>
+                </svg>
+              </span>
+              <span>
+                <span class="chip-label">Ph.D. IIT Bombay</span>
+                <span class="chip-sub">Systems &amp; Embedded AI</span>
+              </span>
+            </div>
+
+            <div class="floating-chip bottom-right">
+              <span class="chip-icon">
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
+                  <polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon>
+                </svg>
+              </span>
+              <span>
+                <span class="chip-label">18+ Years</span>
+                <span class="chip-sub">Academia &amp; R&amp;D</span>
+              </span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4-Column Achievement Stats Row -->
+    <section id="overview" class="stats-section" aria-label="Key Academic Achievements">
+      <div class="container">
+        <div class="stats-grid">
+          <article class="tech-card stat-card">
+            <div class="stat-top">
+              <div class="stat-icon">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M12 2l3 7h7l-5.5 4.5L18.5 21 12 16.8 5.5 21l2-7.5L2 9h7z"></path>
+                </svg>
+              </div>
+              <span class="stat-badge">Indian Patent Office</span>
+            </div>
+            <div>
+              <div class="stat-value" data-target="14" data-suffix="+">14+</div>
+              <div class="stat-label">Patents</div>
+              <p class="stat-desc">8 granted &amp; 6 published Indian patents in Edge AI, Smart Grids &amp; MedTech IoT.</p>
+            </div>
+          </article>
+
+          <article class="tech-card stat-card">
+            <div class="stat-top">
+              <div class="stat-icon">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"></path>
+                  <circle cx="9" cy="7" r="4"></circle>
+                  <path d="M23 21v-2a4 4 0 0 0-3-3.87"></path>
+                  <path d="M16 3.13a4 4 0 0 1 0 7.75"></path>
+                </svg>
+              </div>
+              <span class="stat-badge">Univ. of Mumbai</span>
+            </div>
+            <div>
+              <div class="stat-value" data-target="11" data-suffix="">11</div>
+              <div class="stat-label">PhD Scholars</div>
+              <p class="stat-desc">7 doctoral degrees awarded &amp; 4 active researchers in autonomous systems.</p>
+            </div>
+          </article>
+
+          <article class="tech-card stat-card">
+            <div class="stat-top">
+              <div class="stat-icon">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <rect x="2" y="7" width="20" height="14" rx="2" ry="2"></rect>
+                  <path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"></path>
+                </svg>
+              </div>
+              <span class="stat-badge">DST &middot; AICTE &middot; DRDO</span>
+            </div>
+            <div>
+              <div class="stat-value" data-prefix="₹" data-target="4.8" data-decimals="1" data-suffix=" Cr">₹4.8 Cr</div>
+              <div class="stat-label">Research Grants</div>
+              <p class="stat-desc">Extramural funding secured for CoE labs, MODROBS &amp; consultancy projects.</p>
+            </div>
+          </article>
+
+          <article class="tech-card stat-card">
+            <div class="stat-top">
+              <div class="stat-icon">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"></path>
+                  <path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"></path>
+                </svg>
+              </div>
+              <span class="stat-badge">SCI &middot; IEEE &middot; Scopus</span>
+            </div>
+            <div>
+              <div class="stat-value" data-target="92" data-suffix="+">92+</div>
+              <div class="stat-label">Publications</div>
+              <p class="stat-desc">Peer-reviewed IEEE Transactions, Springer journals &amp; 2,400+ Google Scholar citations.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2-Column Split Career Timeline Row -->
+    <section id="timeline">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <div class="section-eyebrow">Academic Trajectory</div>
+            <h2 class="section-title">Career &amp; Qualification Timeline</h2>
+          </div>
+          <p class="section-subtitle">
+            Two decades of institution building, funded R&amp;D leadership, and engineering pedigree across premier Maharashtra institutes.
+          </p>
+        </div>
+
+        <div class="timeline-split">
+          <!-- Left Column: Academic Experience -->
+          <div class="tech-card timeline-panel">
+            <div class="panel-head">
+              <div class="panel-icon">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <rect x="2" y="7" width="20" height="14" rx="2"></rect>
+                  <path d="M16 7V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v2"></path>
+                </svg>
+              </div>
+              <div>
+                <h3 class="panel-title">Academic Experience</h3>
+                <p class="panel-sub">Leadership, Teaching &amp; Sponsored R&amp;D</p>
+              </div>
+            </div>
+
+            <div class="timeline-list">
+              <article class="timeline-item">
+                <span class="tl-year">2020 &mdash; Present</span>
+                <h4 class="tl-role">Professor &amp; Dean (Research &amp; Development)</h4>
+                <div class="tl-org">Mumbai Institute of Engineering &amp; Technology (Autonomous), Andheri West, Mumbai</div>
+                <p class="tl-detail">Directing institutional R&amp;D policy, NAAC/NBA research criteria, Technology Business Incubator (TBI), and ₹3.2 Cr DST-FIST &amp; Industry CoE grants.</p>
+              </article>
+
+              <article class="timeline-item">
+                <span class="tl-year">2015 &mdash; 2020</span>
+                <h4 class="tl-role">Associate Professor &amp; Head of Department (EXTC)</h4>
+                <div class="tl-org">Vidyalankar Institute of Technology, Wadala, Mumbai</div>
+                <p class="tl-detail">Established the Embedded AI &amp; VLSI Research Lab; mentored 45+ undergraduate capstone cohorts and launched University of Mumbai PhD Research Centre.</p>
+              </article>
+
+              <article class="timeline-item">
+                <span class="tl-year">2010 &mdash; 2015</span>
+                <h4 class="tl-role">Assistant Professor (Senior Scale)</h4>
+                <div class="tl-org">Sardar Patel Institute of Technology, Mumbai</div>
+                <p class="tl-detail">Taught Digital Signal Processing, RTOS, and Microcontrollers; secured AICTE-RPS grant on low-power biomedical telemetry.</p>
+              </article>
+
+              <article class="timeline-item">
+                <span class="tl-year">2007 &mdash; 2010</span>
+                <h4 class="tl-role">Senior Research Fellow &amp; Teaching Associate</h4>
+                <div class="tl-org">IIT Bombay &mdash; Powai, Mumbai</div>
+                <p class="tl-detail">Conducted funded defense &amp; wireless sensor network prototyping under the Wadhwani Electronics Laboratory.</p>
+              </article>
+            </div>
+          </div>
+
+          <!-- Right Column: Qualifications -->
+          <div class="tech-card timeline-panel">
+            <div class="panel-head">
+              <div class="panel-icon cyan">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M22 10v6M2 10l10-5 10 5-10 5z"></path>
+                  <path d="M6 12v5c3 3 9 3 12 0v-5"></path>
+                </svg>
+              </div>
+              <div>
+                <h3 class="panel-title">Academic Qualifications</h3>
+                <p class="panel-sub">Degrees &amp; Executive Credentials</p>
+              </div>
+            </div>
+
+            <div class="timeline-list">
+              <article class="timeline-item">
+                <span class="tl-year">2022</span>
+                <h4 class="tl-role">AICTE-UKIERI Leadership &amp; R&amp;D Governance Fellow</h4>
+                <div class="tl-org">Dudley College &amp; AICTE National Leadership Program</div>
+                <p class="tl-detail">Specialized in university-industry technology transfer, deep-tech startup incubation, and outcome-based academic governance.</p>
+              </article>
+
+              <article class="timeline-item">
+                <span class="tl-year">2007 &mdash; 2011</span>
+                <h4 class="tl-role">Ph.D. in Electrical &amp; Embedded Systems Engineering</h4>
+                <div class="tl-org">Indian Institute of Technology (IIT) Bombay</div>
+                <p class="tl-detail">Doctoral Thesis: <em>&ldquo;Energy-Aware Fault-Tolerant Edge Inference Architectures for Industrial Wireless Sensor Networks.&rdquo;</em></p>
+              </article>
+
+              <article class="timeline-item">
+                <span class="tl-year">2004 &mdash; 2006</span>
+                <h4 class="tl-role">M.Tech. in Embedded Systems &amp; VLSI Design</h4>
+                <div class="tl-org">COEP Technological University, Pune</div>
+                <p class="tl-detail">Graduated with First Class with Distinction (CGPA 9.42/10); Institute Silver Medalist for Master&rsquo;s Dissertation.</p>
+              </article>
+
+              <article class="timeline-item">
+                <span class="tl-year">2000 &mdash; 2004</span>
+                <h4 class="tl-role">B.E. in Electronics &amp; Telecommunication Engineering</h4>
+                <div class="tl-org">Veermata Jijabai Technological Institute (VJTI), Mumbai</div>
+                <p class="tl-detail">University of Mumbai Merit Rank Holder; Led VJTI Robotics &amp; Embedded Systems Student Chapter.</p>
+              </article>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Interactive Filter Tabs + 3-Column Card Grid -->
+    <section id="showcase">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <div class="section-eyebrow">Research &amp; Mentorship Output</div>
+            <h2 class="section-title">Projects, Lectures &amp; Intellectual Property</h2>
+          </div>
+          <p class="section-subtitle">
+            Switch between guided undergraduate innovations, national faculty development programs, and granted Indian patents.
+          </p>
+        </div>
+
+        <div class="filter-bar" role="tablist" aria-label="Portfolio Categories">
+          <button
+            type="button"
+            class="filter-tab active"
+            role="tab"
+            aria-selected="true"
+            data-category="projects"
+          >
+            <span>BE/B.Tech Projects Guided</span>
+            <span class="tab-count">6</span>
+          </button>
+          <button
+            type="button"
+            class="filter-tab"
+            role="tab"
+            aria-selected="false"
+            data-category="lectures"
+          >
+            <span>Guest Lectures &amp; FDPs</span>
+            <span class="tab-count">6</span>
+          </button>
+          <button
+            type="button"
+            class="filter-tab"
+            role="tab"
+            aria-selected="false"
+            data-category="patents"
+          >
+            <span>Patents</span>
+            <span class="tab-count">6</span>
+          </button>
+        </div>
+
+        <div class="portfolio-grid" id="portfolioGrid" role="tabpanel">
+          <!-- Populated dynamically via JS -->
+        </div>
+      </div>
+    </section>
+
+    <!-- 2-Column Minimalist Contact Row -->
+    <section id="contact">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <div class="section-eyebrow">Connect &amp; Collaborate</div>
+            <h2 class="section-title">Academic &amp; Industry Inquiries</h2>
+          </div>
+          <p class="section-subtitle">
+            Open for PhD supervision inquiries, sponsored R&amp;D consultancy, MoUs, and keynote invitations across India.
+          </p>
+        </div>
+
+        <div class="contact-grid">
+          <!-- Left Column: Direct Details -->
+          <div class="tech-card contact-info-card">
+            <div>
+              <h3 class="panel-title" style="margin-bottom: 6px;">Office of Dean R&amp;D</h3>
+              <p class="panel-sub" style="margin-bottom: 22px;">Mumbai Institute of Engineering &amp; Technology, Maharashtra</p>
+
+              <div class="contact-list">
+                <div class="contact-item">
+                  <span class="contact-item-icon">
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                      <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path>
+                      <polyline points="22,6 12,13 2,6"></polyline>
+                    </svg>
+                  </span>
+                  <div style="min-width: 0;">
+                    <div class="contact-item-label">Institutional Email</div>
+                    <div class="contact-item-value" id="emailValue">vikram.patil@mietmumbai.ac.in</div>
+                  </div>
+                  <button type="button" class="copy-btn" id="copyEmailBtn" aria-label="Copy institutional email">Copy</button>
+                </div>
+
+                <div class="contact-item">
+                  <span class="contact-item-icon">
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                      <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+                      <circle cx="12" cy="10" r="3"></circle>
+                    </svg>
+                  </span>
+                  <div>
+                    <div class="contact-item-label">R&amp;D Cell Address</div>
+                    <div class="contact-item-value">Block A, 4th Floor, Andheri (W), Mumbai &ndash; 400053, Maharashtra</div>
+                  </div>
+                </div>
+
+                <div class="contact-item">
+                  <span class="contact-item-icon">
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                      <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path>
+                    </svg>
+                  </span>
+                  <div>
+                    <div class="contact-item-label">Direct Desk &amp; Hours</div>
+                    <div class="contact-item-value">+91 22 2670 4412 &middot; Mon&ndash;Fri, 10:00 AM &ndash; 5:30 PM IST</div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div>
+              <div class="contact-item-label" style="margin-bottom: 10px;">Academic Profiles</div>
+              <div class="social-row">
+                <a href="#contact" class="social-pill" aria-label="Google Scholar Profile">Google Scholar</a>
+                <a href="#contact" class="social-pill" aria-label="IEEE Xplore Author Page">IEEE Xplore</a>
+                <a href="#contact" class="social-pill" aria-label="ORCID Registry">ORCID: 0000-0002-8419</a>
+                <a href="#contact" class="social-pill" aria-label="LinkedIn Profile">LinkedIn</a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Right Column: Minimalist Form -->
+          <div class="tech-card contact-form-card">
+            <h3 class="panel-title" style="margin-bottom: 6px;">Send a Direct Note</h3>
+            <p class="panel-sub" style="margin-bottom: 20px;">For PhD applications, FDP invitations, or industry R&amp;D partnerships.</p>
+
+            <form class="contact-form" id="contactForm">
+              <div class="form-row-2">
+                <div class="field">
+                  <label for="senderName">Full Name</label>
+                  <input id="senderName" name="name" type="text" placeholder="e.g. Prof. Ananya Deshmukh" required />
+                </div>
+                <div class="field">
+                  <label for="senderEmail">Email / Institution</label>
+                  <input id="senderEmail" name="email" type="email" placeholder="name@institute.edu.in" required />
+                </div>
+              </div>
+
+              <div class="field">
+                <label for="inquiryTopic">Inquiry Category</label>
+                <select id="inquiryTopic" name="topic">
+                  <option value="PhD Supervision">PhD Supervision / Research Fellowship</option>
+                  <option value="Industry Consultancy">Industry R&amp;D Consultancy / Sponsored Project</option>
+                  <option value="Keynote / FDP">Keynote Address / AICTE FDP Resource Person</option>
+                  <option value="Patent Licensing">Patent Licensing &amp; Technology Transfer</option>
+                </select>
+              </div>
+
+              <div class="field">
+                <label for="senderMessage">Brief Proposal or Message</label>
+                <textarea id="senderMessage" name="message" placeholder="Share context, timeline, or research alignment..." required></textarea>
+              </div>
+
+              <div class="toast-msg" id="formToast" role="status" aria-live="polite"></div>
+
+              <div class="form-footer">
+                <span class="form-note">Typical response within 2 academic working days.</span>
+                <button type="submit" class="btn-primary">
+                  <span>Send Inquiry</span>
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
+                    <line x1="22" y1="2" x2="11" y2="13"></line>
+                    <polygon points="22 2 15 22 11 13 2 9 22 2"></polygon>
+                  </svg>
+                </button>
+              </div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container footer-inner">
+      <span>&copy; 2026 <strong style="color: var(--text-primary);">Dr. Vikram Patil</strong> &middot; Professor &amp; Dean R&amp;D, Mumbai, Maharashtra.</span>
+      <span>Built with <span class="footer-accent">Tech Minimalist</span> precision.</span>
+    </div>
+  </footer>
+
+  <script>
+    (function () {
+      // 1. Mobile Nav Toggle
+      const mobileMenuBtn = document.getElementById('mobileMenuBtn');
+      const navLinks = document.getElementById('navLinks');
+      if (mobileMenuBtn && navLinks) {
+        mobileMenuBtn.addEventListener('click', () => {
+          const isOpen = navLinks.classList.toggle('open');
+          mobileMenuBtn.setAttribute('aria-expanded', String(isOpen));
+        });
+        navLinks.querySelectorAll('a').forEach((link) => {
+          link.addEventListener('click', () => {
+            navLinks.classList.remove('open');
+            mobileMenuBtn.setAttribute('aria-expanded', 'false');
+          });
+        });
+      }
+
+      // 2. Interactive Typing + Sliding Role Animation
+      const roles = ['Dean R&D', 'Research Guide', 'Tech Innovator'];
+      const roleTextEl = document.getElementById('roleText');
+      const roleButtons = Array.from(document.querySelectorAll('.role-pill-btn'));
+      let currentRoleIdx = 0;
+      let typeTimer = null;
+      let cycleTimer = null;
+
+      function setActivePill(index) {
+        roleButtons.forEach((btn, idx) => {
+          btn.classList.toggle('active', idx === index);
+        });
+      }
+
+      function animateRoleTo(index) {
+        clearTimeout(typeTimer);
+        clearTimeout(cycleTimer);
+        currentRoleIdx = index;
+        setActivePill(index);
+
+        const targetRole = roles[index];
+        roleTextEl.classList.remove('sliding-in');
+        roleTextEl.classList.add('sliding-out');
+
+        setTimeout(() => {
+          roleTextEl.classList.remove('sliding-out');
+          roleTextEl.classList.add('sliding-in');
+          roleTextEl.textContent = '';
+
+          let charIdx = 1;
+          function typeNextChar() {
+            if (charIdx <= targetRole.length) {
+              roleTextEl.textContent = targetRole.slice(0, charIdx);
+              charIdx += 1;
+              typeTimer = setTimeout(typeNextChar, 45);
+            } else {
+              cycleTimer = setTimeout(() => {
+                animateRoleTo((currentRoleIdx + 1) % roles.length);
+              }, 2600);
+            }
+          }
+          typeNextChar();
+        }, 200);
+      }
+
+      roleButtons.forEach((btn) => {
+        btn.addEventListener('click', () => {
+          const idx = Number(btn.getAttribute('data-role-index'));
+          animateRoleTo(idx);
+        });
+      });
+
+      cycleTimer = setTimeout(() => {
+        animateRoleTo(1);
+      }, 2400);
+
+      // 3. Portfolio Data & Interactive Filter Tabs (3-Column Grid)
+      const portfolioData = {
+        projects: [
+          {
+            tag: 'SIH National Winner',
+            tagTone: 'cyan',
+            year: '2025',
+            title: 'Edge-AI Urban Flood Forecasting Node for Mumbai',
+            desc: 'Solar-powered LoRaWAN ultrasonic water-level telemetry with TinyML anomaly prediction deployed across 12 low-lying Mumbai wards.',
+            meta: [
+              { label: 'Team / Batch', value: 'B.E. EXTC (4 Students)' },
+              { label: 'Outcome', value: 'Smart India Hackathon Winner' }
+            ]
+          },
+          {
+            tag: 'MedTech AI',
+            tagTone: 'blue',
+            year: '2024',
+            title: 'Portable Retinopathy Screening on Raspberry Pi 5',
+            desc: 'Quantized Vision Transformer fundus classifier enabling offline diabetic retinopathy triage at rural Maharashtra PHCs.',
+            meta: [
+              { label: 'Team / Batch', value: 'B.Tech AI & DS (3 Students)' },
+              { label: 'Outcome', value: 'IEEE PuneCon Best Paper' }
+            ]
+          },
+          {
+            tag: 'Railways Safety',
+            tagTone: 'cyan',
+            year: '2024',
+            title: 'Autonomous Drone Crack Inspection for Bridges',
+            desc: 'Real-time thermal & optical computer vision pipeline detecting structural micro-fissures on Konkan coastal railway viaducts.',
+            meta: [
+              { label: 'Team / Batch', value: 'B.E. Mechatronics (4 Students)' },
+              { label: 'Outcome', value: '₹2.5L AICTE IDEA Lab Grant' }
+            ]
+          },
+          {
+            tag: 'Agri-IoT',
+            tagTone: 'blue',
+            year: '2023',
+            title: 'Precision Drip Irrigation & Soil NPK Micro-Grid',
+            desc: 'Low-cost electrochemical soil sensing node piloted with Nashik vineyard growers, cutting water usage by 31%.',
+            meta: [
+              { label: 'Team / Batch', value: 'B.E. Electronics (4 Students)' },
+              { label: 'Outcome', value: 'State-Level Avishkar Gold' }
+            ]
+          },
+          {
+            tag: 'Voice AI',
+            tagTone: 'cyan',
+            year: '2023',
+            title: 'Bilingual Marathi-English Telehealth ASR Engine',
+            desc: 'Noise-robust speech recognition model fine-tuned for regional outpatient symptom intake at municipal clinics.',
+            meta: [
+              { label: 'Team / Batch', value: 'B.Tech Comp Engg (3 Students)' },
+              { label: 'Outcome', value: 'Open-Source Dataset (18k clips)' }
+            ]
+          },
+          {
+            tag: 'EV Powertrain',
+            tagTone: 'blue',
+            year: '2022',
+            title: 'Active Thermal BMS for Two-Wheeler Swappable Packs',
+            desc: 'CAN-bus enabled State-of-Health estimator with phase-change cooling optimized for high-ambient Indian summers.',
+            meta: [
+              { label: 'Team / Batch', value: 'B.E. EXTC & Mech (4 Students)' },
+              { label: 'Outcome', value: 'KPIT Sparkle Finalist' }
+            ]
+          }
+        ],
+        lectures: [
+          {
+            tag: 'Keynote Address',
+            tagTone: 'cyan',
+            year: '2025',
+            title: 'Frugal Edge AI for Resilient Urban Infrastructure',
+            desc: 'Keynote delivered at the IEEE Bombay Section Flagship Symposium (IBSSC) focusing on sub-watt neural accelerators.',
+            meta: [
+              { label: 'Host Venue', value: 'IIT Bombay / IEEE Bombay' },
+              { label: 'Audience', value: '350+ Researchers & Engineers' }
+            ]
+          },
+          {
+            tag: 'AICTE-ATAL FDP',
+            tagTone: 'blue',
+            year: '2024',
+            title: '5-Day FDP: TinyML, Edge Inference & Embedded Linux',
+            desc: 'Convenor and lead resource person covering quantization-aware training and CMSIS-NN deployment on ARM Cortex-M.',
+            meta: [
+              { label: 'Sponsor', value: 'AICTE Training & Learning Academy' },
+              { label: 'Participants', value: '180+ Faculty Across India' }
+            ]
+          },
+          {
+            tag: 'Invited Talk',
+            tagTone: 'cyan',
+            year: '2024',
+            title: 'From Lab Prototype to Indian Patent & Tech Transfer',
+            desc: 'Interactive masterclass on prior-art searches, patent claim drafting, and NRDC commercialization pathways.',
+            meta: [
+              { label: 'Host Venue', value: 'VJTI Mumbai & IIC Cell' },
+              { label: 'Format', value: 'Full-Day IP Clinic' }
+            ]
+          },
+          {
+            tag: 'NBA / NAAC Workshop',
+            tagTone: 'blue',
+            year: '2023',
+            title: 'Outcome-Based Research & Sponsored Grant Writing',
+            desc: 'Mentored engineering faculty teams in structuring competitive DST-SERB, BIRAC, and BRNS funding proposals.',
+            meta: [
+              { label: 'Host Venue', value: 'SPIT Mumbai (Autonomous)' },
+              { label: 'Outcome', value: '14 Proposals Submitted' }
+            ]
+          },
+          {
+            tag: 'Industry 4.0 FDP',
+            tagTone: 'cyan',
+            year: '2023',
+            title: 'Digital Twins & Predictive Maintenance in Smart Factories',
+            desc: 'Joint academia-industry FDP conducted with Siemens Center of Excellence covering IIoT protocols and OPC-UA.',
+            meta: [
+              { label: 'Host Venue', value: 'COEP Tech, Pune' },
+              { label: 'Duration', value: '1-Week Hands-On Bootcamp' }
+            ]
+          },
+          {
+            tag: 'Doctoral Colloquium',
+            tagTone: 'blue',
+            year: '2022',
+            title: 'Designing Reproducible Hardware-in-the-Loop Experiments',
+            desc: 'Invited seminar for University of Mumbai PhD scholars on benchmarking latency, energy, and statistical rigor.',
+            meta: [
+              { label: 'Host Venue', value: 'University of Mumbai, Kalina' },
+              { label: 'Audience', value: '90+ PhD Scholars' }
+            ]
+          }
+        ],
+        patents: [
+          {
+            tag: 'Granted Patent',
+            tagTone: 'cyan',
+            year: '2024',
+            title: 'Self-Calibrating Ultrasonic Flood Telemetry Node with Edge Inference',
+            desc: 'Hardware-software architecture reducing false monsoon alerts using multi-echo filtering and solar wake-on-event.',
+            meta: [
+              { label: 'Patent No.', value: 'IN 482910 (Granted)' },
+              { label: 'Co-Inventors', value: 'Dr. V. Patil, R. Kulkarni' }
+            ]
+          },
+          {
+            tag: 'Granted Patent',
+            tagTone: 'cyan',
+            year: '2023',
+            title: 'Wearable Non-Invasive PPG & SpO2 Motion-Artifact Canceller',
+            desc: 'Adaptive FPGA-accelerated LMS filter eliminating motion corruption during ambulatory rural cardiac screening.',
+            meta: [
+              { label: 'Patent No.', value: 'IN 441205 (Granted)' },
+              { label: 'Co-Inventors', value: 'Dr. V. Patil, S. Nair' }
+            ]
+          },
+          {
+            tag: 'Granted Patent',
+            tagTone: 'cyan',
+            year: '2023',
+            title: 'Hybrid LoRa-BLE Mesh Gateway for Underground Metro Tunnels',
+            desc: 'Resilient multi-hop communication relay maintaining worker safety telemetry in GPS-denied concrete corridors.',
+            meta: [
+              { label: 'Patent No.', value: 'IN 429674 (Granted)' },
+              { label: 'Co-Inventors', value: 'Dr. V. Patil, M. Joshi' }
+            ]
+          },
+          {
+            tag: 'Granted Patent',
+            tagTone: 'cyan',
+            year: '2022',
+            title: 'Dynamic Phase-Balancing Controller for Campus Solar Microgrids',
+            desc: 'Real-time reactive power compensator stabilizing feeder voltage under intermittent rooftop PV generation.',
+            meta: [
+              { label: 'Patent No.', value: 'IN 398142 (Granted)' },
+              { label: 'Co-Inventors', value: 'Dr. V. Patil, A. Deshpande' }
+            ]
+          },
+          {
+            tag: 'Published (FER Filed)',
+            tagTone: 'blue',
+            year: '2025',
+            title: 'Zero-Trust Firmware Attestation Module for Industrial IIoT Gateways',
+            desc: 'Lightweight PUF-based hardware root-of-trust verifying edge node integrity prior to cloud telemetry sync.',
+            meta: [
+              { label: 'Application No.', value: '202521019482 A' },
+              { label: 'Status', value: 'Published & Examined' }
+            ]
+          },
+          {
+            tag: 'Design Patent Granted',
+            tagTone: 'blue',
+            year: '2024',
+            title: 'Modular Heat-Dissipating Enclosure for EV Battery Swapping Docks',
+            desc: 'Passive aerodynamic fin geometry reducing peak lithium-ion cell temperature by 6.4 °C in outdoor kiosks.',
+            meta: [
+              { label: 'Design No.', value: 'IN 391048-001' },
+              { label: 'Commercialization', value: 'Licensed to Pune Startup' }
+            ]
+          }
+        ]
+      };
+
+      const portfolioGrid = document.getElementById('portfolioGrid');
+      const filterTabs = Array.from(document.querySelectorAll('.filter-tab'));
+
+      function renderCards(category) {
+        const items = portfolioData[category] || [];
+        portfolioGrid.innerHTML = items.map((item, idx) => `
+          <article class="tech-card portfolio-card" style="animation-delay: ${idx * 45}ms;">
+            <div>
+              <div class="p-card-top">
+                <span class="p-tag ${item.tagTone === 'cyan' ? 'cyan' : ''}">${item.tag}</span>
+                <span class="p-year">${item.year}</span>
+              </div>
+              <h3 class="p-title" style="margin-top: 14px;">${item.title}</h3>
+              <p class="p-desc">${item.desc}</p>
+            </div>
+            <div class="p-meta">
+              ${item.meta.map((m) => `
+                <div class="p-meta-row">
+                  <span class="p-meta-label">${m.label}</span>
+                  <span class="p-meta-val">${m.value}</span>
+                </div>
+              `).join('')}
+            </div>
+          </article>
+        `).join('');
+        attachCardGlowListeners();
+      }
+
+      filterTabs.forEach((tab) => {
+        tab.addEventListener('click', () => {
+          const category = tab.getAttribute('data-category');
+          filterTabs.forEach((t) => {
+            const active = t === tab;
+            t.classList.toggle('active', active);
+            t.setAttribute('aria-selected', String(active));
+          });
+          renderCards(category);
+        });
+      });
+
+      // 4. Subtle Cursor Spotlight on Cards
+      function attachCardGlowListeners() {
+        document.querySelectorAll('.tech-card').forEach((card) => {
+          card.onmousemove = (e) => {
+            const rect = card.getBoundingClientRect();
+            card.style.setProperty('--mouse-x', `${e.clientX - rect.left}px`);
+            card.style.setProperty('--mouse-y', `${e.clientY - rect.top}px`);
+          };
+        });
+      }
+
+      renderCards('projects');
+
+      // 5. Copy Email Button
+      const copyEmailBtn = document.getElementById('copyEmailBtn');
+      const emailValue = document.getElementById('emailValue');
+      if (copyEmailBtn && emailValue) {
+        copyEmailBtn.addEventListener('click', async () => {
+          const email = emailValue.textContent.trim();
+          try {
+            await navigator.clipboard.writeText(email);
+            copyEmailBtn.textContent = 'Copied!';
+            setTimeout(() => { copyEmailBtn.textContent = 'Copy'; }, 1800);
+          } catch (_) {
+            copyEmailBtn.textContent = email;
+          }
+        });
+      }
+
+      // 6. Contact Form Interactive Feedback
+      const contactForm = document.getElementById('contactForm');
+      const formToast = document.getElementById('formToast');
+      if (contactForm && formToast) {
+        contactForm.addEventListener('submit', (e) => {
+          e.preventDefault();
+          const name = document.getElementById('senderName').value.trim();
+          const topic = document.getElementById('inquiryTopic').value;
+          formToast.textContent = `Thank you, ${name}. Your inquiry regarding "${topic}" has been prepared for Dr. Vikram Patil's R&D office.`;
+          formToast.classList.add('visible');
+          contactForm.reset();
+        });
+      }
+    })();
+  </script>
+</body>
+</html>
